@@ -2,7 +2,7 @@
 #multi coversion tool
 while True:
 
-  converter = input(("\n what would you like to covert?\n") + "(1) weight\n" + "(2) height\n" + "(3) temperature\n" + ("please put input input in the form of the number\n"))
+  converter = input(("\n what would you like to convert?\n") + "(1) weight\n" + "(2) height\n" + "(3) temperature\n" + ("please put input input in the form of the number\n"))
 
 
   if converter == "1":
@@ -39,7 +39,7 @@ while True:
       unit ="ft."
       print(f"\n  your height is: {round(height, 2)} {unit}")
 
-    elif unit == "L":
+    elif unit == "F":
       height = height / 0.0328084
       unit ="cms."
       print(f"\n your height is: {round(height, 2)} {unit} \n")
